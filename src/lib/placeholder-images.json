@@ -1,3 +1,76 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "1",
+      "description": "A majestic mountain range at sunrise",
+      "imageUrl": "https://images.unsplash.com/photo-1506880648420-aafaa650d147?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtb3VudGFpbiUyMHN1bnJpc2V8ZW58MHx8fHwxNzY5OTgyMzQ1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mountain sunrise"
+    },
+    {
+      "id": "2",
+      "description": "A serene lake reflecting the clear blue sky",
+      "imageUrl": "https://images.unsplash.com/photo-1586891032469-a82530e3a490?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzZXJlbmUlMjBsYWtlfGVufDB8fHx8MTc3MDA1MDU4NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "serene lake"
+    },
+    {
+      "id": "3",
+      "description": "A dense forest with sunbeams filtering through the trees",
+      "imageUrl": "https://images.unsplash.com/photo-1657210553921-00750fdbe478?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxmb3Jlc3QlMjBzdW5iZWFtc3xlbnwwfHx8fDE3NzAwNTA1ODN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "forest sunbeams"
+    },
+    {
+      "id": "4",
+      "description": "A bustling city street at night with vibrant neon lights",
+      "imageUrl": "https://images.unsplash.com/photo-1529619768328-e37af76c6fe5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjaXR5JTIwbmlnaHR8ZW58MHx8fHwxNzcwMDEyNTUzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "city night"
+    },
+    {
+      "id": "5",
+      "description": "A close-up of a colorful tropical flower",
+      "imageUrl": "https://images.unsplash.com/photo-1554569258-670a25302596?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0cm9waWNhbCUyMGZsb3dlcnxlbnwwfHx8fDE3NzAwNTA1ODR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tropical flower"
+    },
+    {
+      "id": "6",
+      "description": "A sandy beach with gentle waves lapping the shore",
+      "imageUrl": "https://images.unsplash.com/photo-1586495985022-f5ce405887ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzYW5keSUyMGJlYWNofGVufDB8fHx8MTc2OTk5MzY1N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sandy beach"
+    },
+    {
+      "id": "7",
+      "description": "An abstract architectural design with sharp lines",
+      "imageUrl": "https://images.unsplash.com/photo-1531591022136-eb8b0da1e6d0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhYnN0cmFjdCUyMGFyY2hpdGVjdHVyZXxlbnwwfHx8fDE3Njk5OTYwMDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract architecture"
+    },
+    {
+      "id": "8",
+      "description": "A classic car parked on a European street",
+      "imageUrl": "https://images.unsplash.com/photo-1489008777659-ad1fc8e07097?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjbGFzc2ljJTIwY2FyfGVufDB8fHx8MTc2OTkzMzg0NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "classic car"
+    },
+    {
+      "id": "9",
+      "description": "A plate of gourmet food, artfully arranged",
+      "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxnb3VybWV0JTIwZm9vZHxlbnwwfHx8fDE3NzAwMDU0NzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "gourmet food"
+    },
+    {
+      "id": "10",
+      "description": "A portrait of a person with an interesting expression",
+      "imageUrl": "https://images.unsplash.com/photo-1555622169-c466110c27ae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwb3J0cmFpdCUyMGV4cHJlc3Npb258ZW58MHx8fHwxNzcwMDUwNTgzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "portrait expression"
+    },
+    {
+      "id": "11",
+      "description": "A wide desert landscape under a clear sky",
+      "imageUrl": "https://images.unsplash.com/photo-1613109526778-27605f1f27d2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxkZXNlcnQlMjBsYW5kc2NhcGV8ZW58MHx8fHwxNzcwMDE0NzcyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "desert landscape"
+    },
+    {
+      "id": "12",
+      "description": "A collection of vintage books on a wooden shelf",
+      "imageUrl": "https://images.unsplash.com/photo-1658827053969-a181495a33f9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx2aW50YWdlJTIwYm9va3N8ZW58MHx8fHwxNzcwMDUwNTg0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "vintage books"
+    }
+  ]
 }
